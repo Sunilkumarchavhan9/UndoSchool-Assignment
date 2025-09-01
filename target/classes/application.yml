@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: course-search
+  elasticsearch:
+    uris: http://localhost:9200
+    connection-timeout: 30s
+    socket-timeout: 30s
+
+logging:
+  level:
+    com.undooschool.coursesearch: DEBUG
+    org.springframework.data.elasticsearch: DEBUG
+    org.elasticsearch: INFO
